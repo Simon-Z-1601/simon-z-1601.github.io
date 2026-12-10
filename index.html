@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Simon’s portfolio of work in accounting, finance, and data analysis.">
+  <title>Simon | Accounting &amp; Finance</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #f7f5ef;
+      --foreground: #192722;
+      --muted: #516059;
+      --accent: #245643;
+      --rule: #c9d1c4;
+      --project: #e9eee5;
+      --serif: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1.5rem; }
+    body {
+      background: var(--background);
+      color: var(--foreground);
+      font: 1rem/1.65 var(--sans);
+      margin: 0;
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+    .skip-link {
+      background: var(--foreground);
+      color: var(--background);
+      padding: .5rem 1rem;
+      position: absolute;
+      top: .5rem;
+      left: .5rem;
+      transform: translateY(-200%);
+    }
+    .skip-link:focus { transform: none; }
+    .wrap { width: min(100% - 3rem, 66rem); margin-inline: auto; }
+
+    .masthead {
+      align-items: baseline;
+      border-bottom: 1px solid var(--rule);
+      display: flex;
+      gap: 1.5rem;
+      justify-content: space-between;
+      padding-block: 1.5rem;
+    }
+    .brand { font-family: var(--serif); font-size: 1.275rem; font-weight: 700; }
+    .masthead a { text-decoration: none; }
+    .masthead a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .masthead nav { color: var(--accent); display: flex; flex-wrap: wrap; gap: .4rem 1.15rem; font-size: .9375rem; }
+
+    .intro { padding-block: clamp(4rem, 10vw, 8.25rem) clamp(3.75rem, 8vw, 6rem); }
+    .eyebrow {
+      color: var(--accent);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .13em;
+      margin: 0 0 1.15rem;
+      text-transform: uppercase;
+    }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.07; margin: 0; }
+    h1 { font-size: clamp(3.6rem, 9vw, 7.5rem); letter-spacing: -.055em; overflow-wrap: anywhere; }
+    .bio {
+      color: var(--muted);
+      font-size: clamp(1.125rem, 2vw, 1.375rem);
+      margin: 1.5rem 0 0;
+      max-width: 45rem;
+    }
+
+    .content-section {
+      align-items: start;
+      border-top: 1px solid var(--rule);
+      display: grid;
+      gap: clamp(1.4rem, 4vw, 3.5rem);
+      grid-template-columns: minmax(10rem, 1fr) minmax(0, 2.45fr);
+      padding-block: 2.75rem 4rem;
+    }
+    h2 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.045em; }
+    .project {
+      background: var(--project);
+      border-top: 3px solid var(--accent);
+      padding: clamp(1.5rem, 4.5vw, 3rem);
+    }
+    .project h3 { font-size: clamp(1.9rem, 4.2vw, 3.35rem); letter-spacing: -.04em; }
+    .project .description { color: var(--muted); max-width: 58ch; margin: 1rem 0 0; }
+    .project-links { align-items: center; display: flex; flex-wrap: wrap; gap: .85rem 1.35rem; margin-top: 1.65rem; }
+    .project-links a { color: var(--accent); font-weight: 650; text-underline-offset: 4px; }
+    .project-links .primary {
+      background: var(--accent);
+      color: white;
+      display: inline-block;
+      padding: .55rem .95rem;
+      text-decoration: none;
+    }
+    .project-links .primary:hover { text-decoration: underline; }
+    .roles { list-style: none; margin: 0; padding: 0; }
+    .roles li { border-bottom: 1px solid var(--rule); padding-block: 1rem; }
+    .roles li:first-child { padding-top: 0; }
+    .roles li:last-child { border-bottom: 0; padding-bottom: 0; }
+    .roles strong { display: block; font-weight: 670; }
+    .roles span { color: var(--muted); }
+    footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: .875rem; padding-block: 1.35rem 2.25rem; }
+    footer a { text-underline-offset: 4px; }
+
+    @media (max-width: 37.5rem) {
+      .wrap { width: calc(100% - 2.25rem); }
+      .masthead { padding-block: 1.125rem; }
+      .content-section { grid-template-columns: 1fr; padding-block: 1.9rem 2.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead wrap">
+    <a class="brand" href="./index.html">Simon</a>
+    <nav aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main">
+    <section class="intro" aria-labelledby="name">
+      <p class="eyebrow">Accounting &amp; Finance · The University of Hong Kong</p>
+      <h1 id="name">Simon</h1>
+      <p class="bio">I’m Simon, a BBA student in Accounting and Finance at HKU. Through internships in corporate and commercial banking, I’ve worked on financial analysis and credit reviews. I’m interested in how company and market data can inform credit and investment decisions.</p>
+    </section>
+
+    <section class="content-section" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <article class="project" aria-labelledby="project-title">
+        <p class="eyebrow">ACCT 3112 · Group project</p>
+        <h3 id="project-title">Corporate Innovation and Future Stock Returns</h3>
+        <p class="description">Our group used R to study whether companies that spend more on R&amp;D receive more patents, and whether those patents are associated with stronger market-adjusted returns. In our sample, ten additional grants were associated with a 0.58 percentage-point increase in subsequent 12-month market-adjusted return after controlling for firm characteristics.</p>
+        <div class="project-links">
+          <a class="primary" href="https://simon-z-1601.github.io/corporate-innovation-stock-returns/">Read the report</a>
+          <a href="https://github.com/Simon-Z-1601/corporate-innovation-stock-returns">View GitHub repository</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="content-section" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <ul class="roles">
+        <li><strong>Citi</strong><span>Summer Analyst, Financial Institutions Group</span></li>
+        <li><strong>HSBC</strong><span>Commercial Banking Analyst Intern</span></li>
+        <li><strong>Bain &amp; Company</strong><span>Part-time Assistant</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap"><a href="https://github.com/Simon-Z-1601">GitHub profile</a></footer>
+</body>
+</html>
