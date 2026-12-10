@@ -6,153 +6,199 @@
   <meta name="description" content="Simon’s portfolio of work in accounting, finance, and data analysis.">
   <title>Simon | Accounting &amp; Finance</title>
   <style>
-    :root {
-      color-scheme: light;
-      --background: #f7f5ef;
-      --foreground: #192722;
-      --muted: #516059;
-      --accent: #245643;
-      --rule: #c9d1c4;
-      --project: #e9eee5;
-      --serif: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
-      --sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-padding-top: 1.5rem; }
-    body {
-      background: var(--background);
-      color: var(--foreground);
-      font: 1rem/1.65 var(--sans);
-      margin: 0;
-    }
-    a { color: inherit; }
-    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
-    .skip-link {
-      background: var(--foreground);
-      color: var(--background);
-      padding: .5rem 1rem;
-      position: absolute;
-      top: .5rem;
-      left: .5rem;
-      transform: translateY(-200%);
-    }
-    .skip-link:focus { transform: none; }
-    .wrap { width: min(100% - 3rem, 66rem); margin-inline: auto; }
-
-    .masthead {
-      align-items: baseline;
-      border-bottom: 1px solid var(--rule);
-      display: flex;
-      gap: 1.5rem;
-      justify-content: space-between;
-      padding-block: 1.5rem;
-    }
-    .brand { font-family: var(--serif); font-size: 1.275rem; font-weight: 700; }
-    .masthead a { text-decoration: none; }
-    .masthead a:hover { text-decoration: underline; text-underline-offset: 4px; }
-    .masthead nav { color: var(--accent); display: flex; flex-wrap: wrap; gap: .4rem 1.15rem; font-size: .9375rem; }
-
-    .intro { padding-block: clamp(4rem, 10vw, 8.25rem) clamp(3.75rem, 8vw, 6rem); }
-    .eyebrow {
-      color: var(--accent);
-      font-size: .75rem;
-      font-weight: 700;
-      letter-spacing: .13em;
-      margin: 0 0 1.15rem;
-      text-transform: uppercase;
-    }
-    h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.07; margin: 0; }
-    h1 { font-size: clamp(3.6rem, 9vw, 7.5rem); letter-spacing: -.055em; overflow-wrap: anywhere; }
-    .bio {
-      color: var(--muted);
-      font-size: clamp(1.125rem, 2vw, 1.375rem);
-      margin: 1.5rem 0 0;
-      max-width: 45rem;
-    }
-
-    .content-section {
-      align-items: start;
-      border-top: 1px solid var(--rule);
-      display: grid;
-      gap: clamp(1.4rem, 4vw, 3.5rem);
-      grid-template-columns: minmax(10rem, 1fr) minmax(0, 2.45fr);
-      padding-block: 2.75rem 4rem;
-    }
-    h2 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.045em; }
-    .project {
-      background: var(--project);
-      border-top: 3px solid var(--accent);
-      padding: clamp(1.5rem, 4.5vw, 3rem);
-    }
-    .project h3 { font-size: clamp(1.9rem, 4.2vw, 3.35rem); letter-spacing: -.04em; }
-    .project .description { color: var(--muted); max-width: 58ch; margin: 1rem 0 0; }
-    .project-links { align-items: center; display: flex; flex-wrap: wrap; gap: .85rem 1.35rem; margin-top: 1.65rem; }
-    .project-links a { color: var(--accent); font-weight: 650; text-underline-offset: 4px; }
-    .project-links .primary {
-      background: var(--accent);
-      color: white;
-      display: inline-block;
-      padding: .55rem .95rem;
-      text-decoration: none;
-    }
-    .project-links .primary:hover { text-decoration: underline; }
-    .roles { list-style: none; margin: 0; padding: 0; }
-    .roles li { border-bottom: 1px solid var(--rule); padding-block: 1rem; }
-    .roles li:first-child { padding-top: 0; }
-    .roles li:last-child { border-bottom: 0; padding-bottom: 0; }
-    .roles strong { display: block; font-weight: 670; }
-    .roles span { color: var(--muted); }
-    footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: .875rem; padding-block: 1.35rem 2.25rem; }
-    footer a { text-underline-offset: 4px; }
-
-    @media (max-width: 37.5rem) {
-      .wrap { width: calc(100% - 2.25rem); }
-      .masthead { padding-block: 1.125rem; }
-      .content-section { grid-template-columns: 1fr; padding-block: 1.9rem 2.75rem; }
-    }
-  </style>
+  :root{
+    --bg:#ffffff; --panel:#f6f8fa; --text:#1f2328; --muted:#59636e; --line:#d8dee4;
+    --accent:#1f4e79; --accent-soft:#e8f0f8; --tag:#eef1f4;
+  }
+  *{box-sizing:border-box}
+  html{color-scheme:light;scroll-padding-top:68px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .skip-link{position:absolute;left:16px;top:8px;padding:6px 12px;
+    transform:translateY(-160%);z-index:10;background:var(--bg)}
+  .skip-link:focus{transform:none}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  .course-banner{background:#fff4d6;color:#5c4400;text-align:center;font-size:13px;padding:6px 16px}
+  nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+  nav .wrap{display:flex;gap:20px;align-items:center;overflow-x:auto;padding:12px 16px;max-width:1040px;margin:0 auto}
+  nav .brand{font-weight:700;color:var(--text);white-space:nowrap;margin-right:auto}
+  nav a{white-space:nowrap;font-size:15px}
+  .layout{max-width:1040px;margin:0 auto;padding:32px 16px;display:grid;grid-template-columns:240px 1fr;gap:48px}
+  aside{position:sticky;top:76px;align-self:start}
+  .avatar{width:120px;height:120px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+    display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:700;margin-bottom:14px}
+  aside h2{margin:0;font-size:22px} aside p{margin:6px 0;color:var(--muted);font-size:14px}
+  aside ul{list-style:none;padding:0;margin:14px 0 0;font-size:14px} aside li{margin:6px 0}
+  main section{padding-bottom:28px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+  main section:last-child{border-bottom:0}
+  h1{font-size:34px;line-height:1.2;margin:0 0 6px}
+  h2.sec{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+  .lead{font-size:18px;color:var(--muted);margin:0 0 16px}
+  .targets{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+  .targets li{background:var(--accent-soft);color:var(--accent);padding:4px 12px;border-radius:999px;font-size:14px;font-weight:600}
+  .btns{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{border:1px solid var(--accent);padding:8px 16px;border-radius:6px;font-weight:600;font-size:15px}
+  .btn.primary{background:var(--accent);color:var(--bg)}
+  .item{margin-bottom:22px} .item:last-child{margin-bottom:0}
+  .item-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px}
+  .item h3{margin:0;font-size:17px} .when{color:var(--muted);font-size:14px}
+  .item .role{color:var(--muted);font-size:15px;margin:2px 0 6px}
+  .item ul{margin:6px 0 0;padding-left:20px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column}
+  .card h3{margin:0 0 6px;font-size:17px}
+  .card p{margin:0 0 10px;font-size:15px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+  .tags span{background:var(--tag);border-radius:4px;padding:2px 8px;font-size:12px;color:var(--muted)}
+  .card .links{margin-top:auto;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 14px}
+  .skills{display:grid;grid-template-columns:140px 1fr;gap:6px 16px;margin:0}
+  .skills dt{font-weight:600} .skills dd{margin:0}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 16px;border-top:1px solid var(--line)}
+  @media (max-width:760px){
+    .layout{grid-template-columns:1fr;gap:24px;padding-top:24px}
+    aside{position:static;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+    .avatar{width:80px;height:80px;font-size:28px;margin:0}
+    aside ul{width:100%;display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:4px} aside li{margin:0}
+    h1{font-size:28px}
+    .skills{grid-template-columns:1fr} .skills dd{margin-bottom:8px}
+  }
+</style>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="masthead wrap">
-    <a class="brand" href="./index.html">Simon</a>
-    <nav aria-label="Primary">
-      <a href="#projects">Projects</a>
+  <div class="course-banner">ACCT 3112 · Accounting Data Management and Analytics</div>
+
+  <nav aria-label="Primary">
+    <div class="wrap">
+      <a class="brand" href="#top">Simon</a>
       <a href="#experience">Experience</a>
-    </nav>
-  </header>
+      <a href="#projects">Projects</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
 
-  <main class="wrap" id="main">
-    <section class="intro" aria-labelledby="name">
-      <p class="eyebrow">Accounting &amp; Finance · The University of Hong Kong</p>
-      <h1 id="name">Simon</h1>
-      <p class="bio">I’m Simon, a BBA student in Accounting and Finance at HKU. Through internships in corporate and commercial banking, I’ve worked on financial analysis and credit reviews. I’m interested in how company and market data can inform credit and investment decisions.</p>
-    </section>
-
-    <section class="content-section" id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Projects</h2>
-      <article class="project" aria-labelledby="project-title">
-        <p class="eyebrow">ACCT 3112 · Group project</p>
-        <h3 id="project-title">Corporate Innovation and Future Stock Returns</h3>
-        <p class="description">Our group used R to study whether companies that spend more on R&amp;D receive more patents, and whether those patents are associated with stronger market-adjusted returns. In our sample, ten additional grants were associated with a 0.58 percentage-point increase in subsequent 12-month market-adjusted return after controlling for firm characteristics.</p>
-        <div class="project-links">
-          <a class="primary" href="https://simon-z-1601.github.io/corporate-innovation-stock-returns/">Read the report</a>
-          <a href="https://github.com/Simon-Z-1601/corporate-innovation-stock-returns">View GitHub repository</a>
-        </div>
-      </article>
-    </section>
-
-    <section class="content-section" id="experience" aria-labelledby="experience-title">
-      <h2 id="experience-title">Experience</h2>
-      <ul class="roles">
-        <li><strong>Citi</strong><span>Summer Analyst, Financial Institutions Group</span></li>
-        <li><strong>HSBC</strong><span>Commercial Banking Analyst Intern</span></li>
-        <li><strong>Bain &amp; Company</strong><span>Part-time Assistant</span></li>
+  <div class="layout">
+    <aside aria-label="Profile">
+      <div class="avatar" aria-hidden="true">S</div>
+      <div>
+        <h2>Simon</h2>
+        <p>BBA (Accounting &amp; Finance)<br>The University of Hong Kong, 2027</p>
+        <p>Hong Kong</p>
+      </div>
+      <ul>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="https://github.com/Simon-Z-1601">GitHub</a></li>
+        <li><a href="mailto:sz18166@connect.hku.hk">Email</a></li>
       </ul>
-    </section>
-  </main>
+    </aside>
 
-  <footer class="wrap"><a href="https://github.com/Simon-Z-1601">GitHub profile</a></footer>
+    <main id="main">
+      <section aria-labelledby="intro">
+        <h1 id="intro">Hi, I’m Simon.</h1>
+        <p class="lead">Final-year Accounting &amp; Finance student at HKU. I’m interested in how company and market data can inform credit and investment decisions.</p>
+        <ul class="targets" aria-label="Professional interests">
+          <li>Corporate Banking</li>
+          <li>Credit Analysis</li>
+          <li>Data Analytics</li>
+        </ul>
+        <div class="btns">
+          <a class="btn primary" href="#experience">View Experience</a>
+          <a class="btn" href="https://github.com/Simon-Z-1601">GitHub</a>
+          <a class="btn" href="mailto:sz18166@connect.hku.hk">Email Me</a>
+        </div>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-title">
+        <h2 class="sec" id="experience-title">Experience</h2>
+        <div class="item">
+          <div class="item-head">
+            <h3>Citi, Summer Analyst · Financial Institutions Group</h3>
+            <span class="when">June to August 2026</span>
+          </div>
+          <ul>
+            <li>Built a model to streamline daily time-deposit rate quotes.</li>
+            <li>Prepared financial spreads and analyses for credit reviews and supported client due diligence.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <h3>HSBC, Commercial Banking Analyst Intern</h3>
+            <span class="when">July to December 2025</span>
+          </div>
+          <ul>
+            <li>Supported interim and annual credit reviews by analysing company performance, identifying credit risks, and documenting mitigating factors.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 class="sec" id="projects-title">Projects</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Corporate Innovation and Future Stock Returns</h3>
+            <div class="tags"><span>R</span><span>R Markdown</span><span>WRDS</span></div>
+            <p>Our ACCT 3112 group combined patent, accounting, and stock-return data to study corporate innovation in U.S. public companies.</p>
+            <p><strong>Finding:</strong> Higher R&amp;D spending was associated with more grants, and more grants were associated with higher subsequent market-adjusted returns.</p>
+            <div class="links">
+              <a href="https://simon-z-1601.github.io/corporate-innovation-stock-returns/">Live report</a>
+              <a href="https://github.com/Simon-Z-1601/corporate-innovation-stock-returns">Code on GitHub</a>
+            </div>
+          </article>
+          <article class="card">
+            <h3>R&amp;D Spending and Patent Output</h3>
+            <div class="tags"><span>R</span><span>Compustat</span><span>OLS regression</span></div>
+            <p>In the first analysis, we linked prior-year R&amp;D spending to next-year U.S. utility patent grants across 20,652 firm-years.</p>
+            <p><strong>Finding:</strong> An additional US$10 million in prior-year R&amp;D spending was associated with about 1.16 more grants in the full model.</p>
+            <div class="links">
+              <a href="https://simon-z-1601.github.io/corporate-innovation-stock-returns/#h1-regression-results">Report section</a>
+              <a href="https://github.com/Simon-Z-1601/corporate-innovation-stock-returns/blob/main/report.Rmd">Code on GitHub</a>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Patent Grants and Stock Returns</h3>
+            <div class="tags"><span>R</span><span>CRSP</span><span>OLS regression</span></div>
+            <p>In the second analysis, we tested whether patent grants were associated with subsequent 12-month market-adjusted stock returns.</p>
+            <p><strong>Finding:</strong> Ten additional grants were associated with a 0.58 percentage-point increase in subsequent market-adjusted return in the full model.</p>
+            <div class="links">
+              <a href="https://simon-z-1601.github.io/corporate-innovation-stock-returns/#h2-regression-results">Report section</a>
+              <a href="https://github.com/Simon-Z-1601/corporate-innovation-stock-returns/blob/main/report.Rmd">Code on GitHub</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="leadership" aria-labelledby="leadership-title">
+        <h2 class="sec" id="leadership-title">Leadership</h2>
+        <div class="item">
+          <div class="item-head">
+            <h3>Supplier Due Diligence Project, Bain &amp; Company</h3>
+            <span class="when">2024 to 2025</span>
+          </div>
+          <ul>
+            <li>Led a four-person team and analysed multi-year, multi-brand data to identify demand trends.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-title">
+        <h2 class="sec" id="skills-title">Skills</h2>
+        <dl class="skills">
+          <dt>Data &amp; coding</dt><dd>R (tidyverse, ggplot2, R Markdown), Python (basic)</dd>
+          <dt>Tools</dt><dd>Microsoft Excel, Capital IQ, Think-Cell</dd>
+          <dt>Languages</dt><dd>Mandarin (native), English (proficient), Cantonese (basic)</dd>
+        </dl>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 class="sec" id="contact-title">Contact</h2>
+        <p>You can reach me at <a href="mailto:sz18166@connect.hku.hk">sz18166@connect.hku.hk</a>.</p>
+      </section>
+    </main>
+  </div>
+
+  <footer>Built with GitHub Pages. Last updated December 2026.</footer>
 </body>
 </html>
