@@ -46,10 +46,11 @@
   .item h3{margin:0;font-size:17px} .when{color:var(--muted);font-size:14px}
   .item .role{color:var(--muted);font-size:15px;margin:2px 0 6px}
   .item ul{margin:6px 0 0;padding-left:20px}
-  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:16px}
   .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column}
   .card h3{margin:0 0 6px;font-size:17px}
   .card p{margin:0 0 10px;font-size:15px}
+  .card ul{margin:0 0 14px;padding-left:20px;font-size:15px}
+  .item li + li,.card li + li{margin-top:4px}
   .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
   .tags span{background:var(--tag);border-radius:4px;padding:2px 8px;font-size:12px;color:var(--muted)}
   .card .links{margin-top:auto;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 14px}
@@ -120,8 +121,9 @@
             <span class="when">June to August 2026</span>
           </div>
           <ul>
-            <li>Built a model to streamline daily time-deposit rate quotes.</li>
-            <li>Prepared financial spreads and analyses for credit reviews and supported client due diligence.</li>
+            <li>Initiated a project to streamline daily time deposit rate quotes, building a model that cut quote preparation time by approximately 90% and was fully adopted across the Corporate Banking division.</li>
+            <li>Developed a client coverage strategy for HK asset managers by identifying client needs and wallet opportunities, creating a scalable cross-selling model for the bank’s markets and investor services products to drive business growth.</li>
+            <li>Assisted in client engagement activities by conducting client due diligence, preparing financial spreads and analyses for credit reviews, and developing presentations for client pitches.</li>
           </ul>
         </div>
         <div class="item">
@@ -130,45 +132,60 @@
             <span class="when">July to December 2025</span>
           </div>
           <ul>
-            <li>Supported interim and annual credit reviews by analysing company performance, identifying credit risks, and documenting mitigating factors.</li>
+            <li>Supported relationship managers in preparing 23 interim and annual credit reviews, analysing clients’ latest operating and financial performance to identify key credit risks and mitigants.</li>
+            <li>Coordinated with risk control teams and RMs to manage deteriorating credits, tracking credit limit breaches and defaults across lending portfolios and helping restructure loan facilities and covenants to reduce expected losses.</li>
+            <li>Tracked and analysed market trends affecting loans to general trading companies and recommended strategic sector exposure adjustments to support proactive risk control and yield enhancement.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <h3>Bain &amp; Company, Inc. · Part-time Assistant</h3>
+            <span class="when">December 2024 to May 2025</span>
+          </div>
+          <ul>
+            <li>Built a five-year hiring trend forecast for mainland China using regression analysis of A-share company data to inform a listed online recruitment company's strategic transition.</li>
+            <li>Led a team of 4 to deliver a hot runner supplier due diligence project on a tight schedule, cleaning and analysing multiple sets of multi-year, multi-brand data to identify industry trends for demand forecasting.</li>
+            <li>Contributed to Bain’s white paper on diversity, equity, and inclusion by researching interviewees’ backgrounds, helping prepare interview questions, and summarising key findings.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <h3>China Fortune Securities · Asset Management Intern</h3>
+            <span class="when">July to August 2024</span>
+          </div>
+          <ul>
+            <li>Co-developed an investment memo with the portfolio manager by analysing company fundamentals and potential catalysts, helping secure investment committee approval for a stock that later outperformed the market.</li>
+            <li>Managed the internal risk management system before investment execution to identify potential risk events and assisted in preparing legal and compliance documents for clients.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <h3>Hermitage Capital (Asia) · Private Equity Analyst Intern</h3>
+            <span class="when">May to July 2024</span>
+          </div>
+          <ul>
+            <li>Generated an in-depth research report on the vector database market, analysing key growth drivers and potential industry risks to support a US$5 million investment in a leading vector database provider.</li>
+            <li>Conducted memory hardware industry cycle analysis and drafted a teaser highlighting rising prices and volumes.</li>
+            <li>Supported post-investment value creation for over 4 portfolio companies by tracking KPIs, helping develop exit strategies, and drafting semi-annual reports on investment performance and portfolio developments.</li>
           </ul>
         </div>
       </section>
 
       <section id="projects" aria-labelledby="projects-title">
         <h2 class="sec" id="projects-title">Projects</h2>
-        <div class="cards">
-          <article class="card">
-            <h3>Corporate Innovation and Future Stock Returns</h3>
-            <div class="tags"><span>R</span><span>R Markdown</span><span>WRDS</span></div>
-            <p>Our ACCT 3112 group combined patent, accounting, and stock-return data to study corporate innovation in U.S. public companies.</p>
-            <p><strong>Finding:</strong> Higher R&amp;D spending was associated with more grants, and more grants were associated with higher subsequent market-adjusted returns.</p>
-            <div class="links">
-              <a href="https://simon-z-1601.github.io/corporate-innovation-stock-returns/">Live report</a>
-              <a href="https://github.com/Simon-Z-1601/corporate-innovation-stock-returns">Code on GitHub</a>
-            </div>
-          </article>
-          <article class="card">
-            <h3>R&amp;D Spending and Patent Output</h3>
-            <div class="tags"><span>R</span><span>Compustat</span><span>OLS regression</span></div>
-            <p>In the first analysis, we linked prior-year R&amp;D spending to next-year U.S. utility patent grants across 20,652 firm-years.</p>
-            <p><strong>Finding:</strong> An additional US$10 million in prior-year R&amp;D spending was associated with about 1.16 more grants in the full model.</p>
-            <div class="links">
-              <a href="https://simon-z-1601.github.io/corporate-innovation-stock-returns/#h1-regression-results">Report section</a>
-              <a href="https://github.com/Simon-Z-1601/corporate-innovation-stock-returns/blob/main/report.Rmd">Code on GitHub</a>
-            </div>
-          </article>
-          <article class="card">
-            <h3>Patent Grants and Stock Returns</h3>
-            <div class="tags"><span>R</span><span>CRSP</span><span>OLS regression</span></div>
-            <p>In the second analysis, we tested whether patent grants were associated with subsequent 12-month market-adjusted stock returns.</p>
-            <p><strong>Finding:</strong> Ten additional grants were associated with a 0.58 percentage-point increase in subsequent market-adjusted return in the full model.</p>
-            <div class="links">
-              <a href="https://simon-z-1601.github.io/corporate-innovation-stock-returns/#h2-regression-results">Report section</a>
-              <a href="https://github.com/Simon-Z-1601/corporate-innovation-stock-returns/blob/main/report.Rmd">Code on GitHub</a>
-            </div>
-          </article>
-        </div>
+        <article class="card">
+          <h3>Corporate Innovation and Future Stock Returns</h3>
+          <div class="tags"><span>R</span><span>R Markdown</span><span>OLS regression</span></div>
+          <p>Our ACCT 3112 group combined patent, accounting, and stock-return data to study whether R&amp;D spending is associated with more patent grants and whether patent grants are associated with subsequent market-adjusted stock returns.</p>
+          <ul>
+            <li><strong>R&amp;D and patent output.</strong> An additional US$10 million in prior-year R&amp;D spending was associated with about 1.16 more utility patent grants in the following year.</li>
+            <li><strong>Patents and stock returns.</strong> Ten additional patent grants were associated with a 0.58 percentage-point increase in subsequent 12-month market-adjusted stock returns.</li>
+          </ul>
+          <div class="links">
+            <a href="https://simon-z-1601.github.io/corporate-innovation-stock-returns/">Live report</a>
+            <a href="https://github.com/Simon-Z-1601/corporate-innovation-stock-returns">Code on GitHub</a>
+          </div>
+        </article>
       </section>
 
       <section id="leadership" aria-labelledby="leadership-title">
